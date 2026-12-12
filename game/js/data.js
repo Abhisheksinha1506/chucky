@@ -1,7 +1,6 @@
 'use strict';
-// Chucky — fan tribute. Evidence: original-Xbox game by Vicious Cycle Software
 // (Engine 2.6), map/region/loading-screen structure, dev cheats menu, English
-// loc layer incl. "Chucky"/"Loading"/"New G...". Genre unknown; "Chucky" +
+// loc layer incl. "Nursery Fuse Escape"/"Loading"/"New G...". Genre unknown; "Nursery Fuse Escape" +
 // maps suggests horror. Original top-down maze horror: escape with fuses.
 const DATA = {
   tile: 40,

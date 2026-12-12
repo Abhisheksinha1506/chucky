@@ -1,1 +1,1 @@
-Chucky is a horror maze-crawler fan tribute rebuilt from original-Xbox leftovers (Vicious Cycle Software engine files, maps/regions/loading screens). Collect fuses, escape the dolls, and keep your sanity intact across the Nursery and Playroom.
+Horror maze crawler: find the fuses, hide from haunted dolls and get out of the nursery.

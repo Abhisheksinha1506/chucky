@@ -1,22 +1,12 @@
-# Chucky
+# Nursery Fuse Escape
 
 ![Concept art: Pale red-eyed dolls close in through a dark nursery while a flashlight beam picks out a fuse box.](docs/concept-art.svg)
 
-## Overview
+Horror maze crawler: find the fuses, hide from haunted dolls and get out of the nursery.
 
-Chucky is a horror maze-crawler fan tribute. The source archive is a
-fascinating piece of preservation: an original-Xbox game by Vicious
-Cycle Software, built on their in-house Engine 2.6, complete with a
-devkit deployment script (`deploy_xbox.bat` copying files to
-`devkit:\Chucky`), retail and release XEX executables, two map files,
-four region files, six loading screens, five sound streams, and English
-localization strings including the title "Chucky", "Loading",
-"New G...", "GameSetting", and a "DevCheatsMenu". The actual binaries
-and content files are not runnable here, and the genre is unconfirmed —
-the title suggests horror. This build is an original top-down horror
-game consistent with that evidence: escape the maze, collect fuses,
-and keep your sanity intact while unkillable dolls hunt you through
-BFS-pathfinding corridors.
+> Unofficial, non-commercial fan project inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
+
+**Play it:** https://nursery-fuse-escape.vercel.app
 
 ## Features
 
@@ -84,45 +74,16 @@ interstitial before the next maze.
   door, particles, flashlight darkness, sanity vignette, and HUD.
 - `game/js/game.js` — keyboard input and requestAnimationFrame shell.
 - `game/tests/smoke.js` — 19 headless checks.
-- `wiki/` — evidence audit and per-system design notes.
 - `docs/` — build plan, playtest notes, known issues.
 
 ## Roadmap / known issues
 
-Possible extensions: hiding spots and a noise mechanic, sanity-based
-powers (reveals, sprint bursts), more mazes matching the original's
-four-region structure, and WebAudio drones and stingers. Known
-limitations: procedural art only, no audio, fixed camera showing the
-whole maze, dolls cannot be fought (intentional horror design), and
-the original game's actual genre, controls, and objectives are
-unknowable from the surviving file structure — everything here is a
-labeled reconstruction. See `docs/KNOWN_ISSUES.md`.
-
-## Background / history
-
-Chucky appears to be a small original-Xbox title by Vicious Cycle
-Software — the same studio behind Vicious Cycle engine tech — built
-with their Engine 2.6 and deployed to a devkit via `deploy_xbox.bat`.
-The presence of two XEX executables (retail-style and release/debug),
-six loading screens, and a developer cheats menu suggests a compact
-but structured game. Whether it is connected to the Child's Play
-franchise cannot be confirmed from filenames alone; this tribute
-deliberately uses generic nightmare imagery rather than any licensed
-likeness.
+See `docs/KNOWN_ISSUES.md`.
 
 ## Credits
 
-All code, art, and design in this repository are original work produced
-for this tribute. The only source material used is the file inventory
-and localization strings documented in the supplied archive.
-
-## Disclaimer / no affiliation
-
-Unofficial fan project for archival and educational purposes. Not
-affiliated with or endorsed by Vicious Cycle Software, the original
-developers, or any rights holder. All trademarks belong to their
-respective owners.
+- Code, art and text in this repository: the project author, with AI assistance.
 
 ## License
 
-MIT License — see `LICENSE`.
+MIT, see [LICENSE](LICENSE). It covers this project's own code, art and text.

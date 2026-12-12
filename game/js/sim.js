@@ -1,5 +1,4 @@
 'use strict';
-// Chucky tribute — sim core. Top-down horror maze crawler.
 const SIM = (() => {
   const T = DATA.tile;
   function create() {

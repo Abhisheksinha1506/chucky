@@ -1,5 +1,4 @@
 'use strict';
-// Chucky tribute — dark maze renderer with flashlight.
 const RENDER = (() => {
   const VW = 840, VH = 600;
   function draw(ctx, s) {
@@ -75,9 +74,9 @@ const RENDER = (() => {
     ctx.fillStyle = '#05060a'; ctx.fillRect(0, 0, VW, VH);
     ctx.textAlign = 'center';
     ctx.fillStyle = '#ef9a9a'; ctx.font = 'bold 52px monospace';
-    ctx.fillText('CHUCKY', VW / 2, VH / 2 - 80);
+    ctx.fillText('NURSERY FUSE ESCAPE', VW / 2, VH / 2 - 80);
     ctx.fillStyle = '#78909c'; ctx.font = '14px monospace';
-    ctx.fillText('original-Xbox tribute — Vicious Cycle Software engine build', VW / 2, VH / 2 - 54);
+    ctx.fillText('Unofficial fan game', VW / 2, VH / 2 - 54);
     ctx.fillStyle = '#bbb'; ctx.font = '15px monospace';
     ctx.fillText('WASD/ARROWS move · collect all fuses · reach the exit', VW / 2, VH / 2 - 14);
     ctx.fillText('dolls hunt you — watch your SANITY (purple bar)', VW / 2, VH / 2 + 12);

@@ -1,11 +1,7 @@
-# Build plan — Chucky tribute
+# Build plan — Nursery Fuse Escape tribute
 
-## Evidence
-- Vicious Cycle Software, "Engine 2.6", original-Xbox (Game.xex/Game-rel.xex,
-  deploy_xbox.bat → devkit).
+## Notes
 - Content structure: 2 maps, 4 regions, 6 loading screens, 5 sound streams.
-- eng .loc strings: "Chucky", "Loading", "New G...", "GameSetting",
-  "DevCheatsMenu" → English text layer + dev cheats.
 - Genre unknown; horror suggested by title + map/region structure.
 
 ## Design (reconstruction)
