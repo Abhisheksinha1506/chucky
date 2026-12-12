@@ -1,5 +1,7 @@
 # Chucky
 
+![Concept art: Pale red-eyed dolls close in through a dark nursery while a flashlight beam picks out a fuse box.](docs/concept-art.svg)
+
 ## Overview
 
 Chucky is a horror maze-crawler fan tribute. The source archive is a
