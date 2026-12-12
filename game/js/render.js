@@ -76,7 +76,7 @@ const RENDER = (() => {
     ctx.fillStyle = '#ef9a9a'; ctx.font = 'bold 52px monospace';
     ctx.fillText('NURSERY FUSE ESCAPE', VW / 2, VH / 2 - 80);
     ctx.fillStyle = '#78909c'; ctx.font = '14px monospace';
-    ctx.fillText('Unofficial fan game', VW / 2, VH / 2 - 54);
+    ctx.fillText('Find the fuses. Do not wake the dolls.', VW / 2, VH / 2 - 54);
     ctx.fillStyle = '#bbb'; ctx.font = '15px monospace';
     ctx.fillText('WASD/ARROWS move · collect all fuses · reach the exit', VW / 2, VH / 2 - 14);
     ctx.fillText('dolls hunt you — watch your SANITY (purple bar)', VW / 2, VH / 2 + 12);

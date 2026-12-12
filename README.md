@@ -4,7 +4,7 @@
 
 Horror maze crawler: find the fuses, hide from haunted dolls and get out of the nursery.
 
-> Unofficial, non-commercial fan project inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
+> Inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
 
 **Play it:** https://nursery-fuse-escape.vercel.app
 

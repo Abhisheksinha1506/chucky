@@ -1,4 +1,4 @@
-# Build plan — Nursery Fuse Escape tribute
+# Build plan — Nursery Fuse Escape
 
 ## Notes
 - Content structure: 2 maps, 4 regions, 6 loading screens, 5 sound streams.

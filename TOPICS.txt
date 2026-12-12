@@ -2,7 +2,6 @@ horror
 maze
 survival
 top-down
-fan-game
 browser-game
 html5-canvas
 javascript
